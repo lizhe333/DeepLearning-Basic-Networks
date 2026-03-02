@@ -1,66 +1,75 @@
-# Basic_Network 🌟
-![Stars](https://img.shields.io/github/stars/colorfulandcjy0806/Basic_Network?style=social)
-![Forks](https://img.shields.io/github/forks/colorfulandcjy0806/Basic_Network?style=social)
-[![GitHub repo watchers](https://img.shields.io/github/watchers/colorfulandcjy0806/Basic_Network?style=flat&logo=github&logoColor=whitesmoke&label=Watchers)](https://github.com/colorfulandcjy0806/Basic_Network/watchers)
+# Basic_Network (Personal Learning & Reproduction)
 
-[![GitHub Commit](https://img.shields.io/github/commit-activity/m/colorfulandcjy0806/Basic_Network?label=Commit)](https://github.com/colorfulandcjy0806/Basic_Network/commits/main/)
-[![Pr](https://img.shields.io/github/issues-pr-closed-raw/colorfulandcjy0806/Basic_Network.svg?label=Merged+PRs&color=green)](https://github.com/colorfulandcjy0806/Basic_Network/pulls)
-[![GitHub issues](https://img.shields.io/github/issues/colorfulandcjy0806/Basic_Network?color=critical&label=Issues)](https://github.com/colorfulandcjy0806/Basic_Network/issues?q=is%3Aopen+is%3Aissue)
-[![GitHub closed issues](https://img.shields.io/github/issues-closed/colorfulandcjy0806/Basic_Network?color=success&label=Issues)](https://github.com/colorfulandcjy0806/Basic_Network/issues?q=is%3Aissue+is%3Aclosed) 
+> **⚠️ Disclaimer / 声明**
+>
+> This repository is a fork of [colorfulandcjy0806/Basic_Network](https://github.com/colorfulandcjy0806/Basic_Network).
+>
+> 本项目 Fork 自原作者 **colorfulandcjy0806** 的 `Basic_Network` 仓库，仅用于个人学习、代码复现与笔记记录。
+> 所有的原始代码、架构设计与版权均归原作者所有。
+>
+> This repo is used for personal learning notes and code reproduction. All original code rights belong to the original authors.
 
-[![GitHub repo size](https://img.shields.io/github/repo-size/colorfulandcjy0806/Basic_Network?style=flat&logo=github&logoColor=whitesmoke&label=Repo%20Size)](https://github.com/colorfulandcjy0806/Basic_Network/archive/refs/heads/main.zip)
-![License](https://img.shields.io/github/license/colorfulandcjy0806/Basic_Network)
+## 📚 学习目标与路线 (Learning Path)
 
-Welcome to **Basic_Network**, your go-to repository for replicating classic deep learning architectures in the computer vision realm. From image classification to object detection and segmentation, we’ve got it all covered. Our mission is to make state-of-the-art deep learning accessible, understandable, and functional for researchers and developers alike. Join us on our journey as we dive deeper into the realm of multimodal content learning. 
+本项目主要用于记录我在计算机视觉领域的学习过程，通过复现经典网络结构来加深对深度学习原理的理解。
 
-## 🌈 Features
+### 📝 学习笔记 (My Notes)
+我在 `note/` 目录下记录了详细的学习笔记、公式推导以及实验心得：
 
-- **Classic Network Replications**: Dive into our PyTorch implementations of iconic networks like ResNet and ViT.
-- **Multitask Learning**: We go beyond image classification to include object detection and image segmentation.
-- **Clean Code**: Our code is crafted for clarity and maintainability, complete with detailed annotations.
-- **Performance Benchmarks**: We provide comparative performance metrics across standard datasets.
-- **Continuous Evolution**: Stay tuned for the integration of cutting-edge models and multimodal learning approaches.
+- **Classification (图像分类)**
+  - [x] **Vision Transformer (ViT)**: [`note/classification-models/CV/MyViT.ipynb`](note/classification-models/CV/MyViT.ipynb)
+    - 深入剖析 Patch Embedding 与 Multi-Head Self-Attention 机制。
+    - 详细注释了 `VisionTransformer.py` 中的维度变换过程。
+  - [x] **DenseNet**: [`note/classification-models/CV/MyDenseNet.ipynb`](note/classification-models/CV/MyDenseNet.ipynb)
+    - 理解 Dense Block 的特征重用与连接方式。
+  - [ ] **ResNet**: [`note/classification-models/CV/MyResNet.ipynb`](note/classification-models/CV/MyResNet.ipynb) (In Progress)
 
-## 🚀 Getting Started
+### 🛠️ 修改记录 (Changelog)
+在此记录我对源代码所做的修改（如添加注释、修复 Bug 或调整参数）：
 
-Ensure you have Python and PyTorch installed before you begin. Here’s how to get set up with Basic_Network:
+- **VisionTransformer.py**: 添加了详细的中文注释，解释了 MSA 模块的 QKV 变换与 Attention Score 计算。
+- **README.md**: 更新了项目说明，添加了 Fork 声明与个人学习板块。
+- **Environment**: 针对本地环境调整了部分依赖版本。
 
-```bash
-git clone https://github.com/colorfulandcjy0806/Basic_Network.git
-cd Basic_Network
-```
+---
 
-## What’s Inside?
+## 🌟 原项目介绍 (Original Project Introduction)
 
-- **Classification Models**: Tap into our collection of models designed for pinpoint accuracy in image classification.
-- **Detection Models**: Explore models that can detect and precisely locate objects within an image.
-- **Segmentation Models**: Uncover models adept at distinguishing between different segments of an image, ideal for detailed analysis.
+*(Below is the introduction from the original repository)*
 
-## 🌐 Explore Our Work
+**Basic_Network** is a repository for replicating classic deep learning architectures in the computer vision realm. From image classification to object detection and segmentation, we’ve got it all covered. Our mission is to make state-of-the-art deep learning accessible, understandable, and functional for researchers and developers alike.
+
+### 🌈 Features (核心功能)
+
+- **Classic Network Replications**: PyTorch implementations of iconic networks like ResNet and ViT.
+- **Multitask Learning**: Includes object detection and image segmentation.
+- **Clean Code**: Crafted for clarity and maintainability, complete with detailed annotations.
+- **Performance Benchmarks**: Comparative performance metrics across standard datasets.
+
+### 📂 Project Structure (项目结构)
 
 Dive into each domain with comprehensive guides and examples:
 
-- **Classification**: `classification-models/`
-- **Detection**: `detection-models/`
-- **Segmentation**: `segmentation-models/`
+- **Classification**: `classification-models/` - Pinpoint accuracy in image classification.
+- **Detection**: `detection-models/` - Detect and precisely locate objects.
+- **Segmentation**: `segmentation-models/` - Distinguish between different segments of an image.
 
-Your journey towards mastering deep learning in computer vision begins here. Let **Basic_Network** be your guide to the complex, fascinating world of neural networks and beyond.
+## 🚀 Getting Started
 
-### ✊ News with a Focus on Networks for Basic_Network
+Ensure you have Python and PyTorch installed before you begin.
 
-#### 🚀 New Networks Recently Implemented
+```bash
+# Clone this repository
+git clone <your-repo-url>
+cd Basic_Network
 
-- [x] **U-Net for Medical Image Segmentation**: Adopt U-Net for a focus on segmentation in medical imaging, supporting a wider range of segmentation applications, particularly in biomedical imaging.
-- [ ] **Transformer Models (e.g., DETR, DeiT)**: Introduced models based on Transformers that have shown great performance in tasks like image classification and object detection.
+# Install dependencies
+pip install torch torchvision
+```
 
-#### 🌐 Introducing Better Tools
-- [x] **[augmentation.py](https://github.com/colorfulandcjy0806/Basic_Network/blob/main/segmentation-models/tool/augmentation.py) (April 2024)**: Implemented data augmentation techniques using the Albumentations library. This script is designed to enhance image datasets by applying various transformations such as flipping, rotation, scaling, brightness/contrast adjustment, and more.
+## 🤝 Acknowledgements
 
-## 🤝 Community contributors
-
-<a href="https://github.com/colorfulandcjy0806/Basic_Network/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=colorfulandcjy0806/Basic_Network" />
-</a>
+Special thanks to [colorfulandcjy0806](https://github.com/colorfulandcjy0806) for providing such a comprehensive collection of network implementations.
 
 ## 📄 License
 
